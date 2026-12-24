@@ -13,6 +13,8 @@
 
 </div>
 
+**[Watch the 54-second presentation](assets/ReDUCE_presentation.mp4)**
+
 ---
 
 ## Why
