@@ -1,0 +1,9 @@
+numpy>=1.24
+scipy>=1.10
+tqdm
+# real-model backend only:
+torch>=2.1
+transformers>=4.40
+accelerate
+# optional, for --load_in_4bit:
+bitsandbytes

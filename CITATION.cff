@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "ReDUCE: Step-level epistemic/aleatoric uncertainty decomposition of LLM reasoning"
+authors:
+  - family-names: NoorMohammadzadehMaleki
+    given-names: Deniz
+license: MIT
+repository-code: "https://github.com/Deniznmm/ReDUCE-LLM-Uncertainty"
